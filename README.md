@@ -5,6 +5,6 @@
 
 <p align="center">
   <br>
-  <samp>I barely write code anymore.</samp><br>
-  <samp>I've never built more.</samp>
+  <samp>It's done before I finish the thought.</samp><br>
+  <samp>So I've started having longer thoughts.</samp>
 </p>
