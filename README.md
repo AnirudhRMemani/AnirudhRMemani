@@ -5,7 +5,6 @@
 
 <p align="center">
   <br>
-  <samp>I spent years telling machines how.</samp><br>
-  <samp>Now they ask me what for.</samp><br>
-  <samp>I'm still working on my answer.</samp>
+  <samp>I barely write code anymore.</samp><br>
+  <samp>I've never built more.</samp>
 </p>
